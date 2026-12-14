@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alimentos y bebidas · Is Trade International</title>
+<meta name="claude:search" content="Prototipo de rediseño del sitio web de una importadora de materias primas industriales. Portada con una ruta de países que sirve de selector, catálogo con buscador, ficha de producto y formulario de cotización. Estilo sobrio en azul ultramar y acento cúrcuma, tipografía Archivo.">
+<meta name="description" content="Aditivos, especias, material de empaque, plásticos y recubrimientos. Embarque directo de fábrica a tu puerto, en contenedor completo o carga consolidada.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="envoltura">
+    <a class="logo" href="index.html"><img src="https://is-ti.com/assets/img/isti.png" alt="Is Trade International, inicio" width="64" height="44"></a>
+    <button class="abrir-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="catalogo.html" aria-current="page">Productos</a>
+      <a href="servicio.html">Cómo trabajamos</a>
+      <details>
+        <summary>Países</summary>
+        <ul>
+          <li><a href="pais.html">Estados Unidos</a></li>
+          <li><a href="pais.html">Panamá</a></li>
+          <li><a href="pais.html">Colombia</a></li>
+          <li><a href="pais.html">Venezuela</a></li>
+          <li><a href="pais.html">Argentina</a></li>
+          <li><a href="pais.html">España</a></li>
+        </ul>
+      </details>
+      <a href="empresas.html">Empresas</a>
+      <a href="index.html#contacto">Contacto</a>
+      <div class="idioma" role="group" aria-label="Idioma">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+  <header class="encabezado-pagina">
+    <div class="envoltura">
+      <nav class="migas" aria-label="Migas de pan"><ol><li><a href="index.html">Inicio</a></li><li><a href="pais.html">Venezuela</a></li><li aria-current="page">Alimentos y bebidas</li></ol></nav>
+      <h1>Alimentos y bebidas</h1>
+      <p>Aditivos, especias y condimentos para salsas, cárnicos, panificación y bebidas.</p>
+    </div>
+  </header>
+
+  <div class="envoltura catalogo">
+    <nav class="filtros" aria-labelledby="t-filtros">
+      <h2 id="t-filtros">Líneas de producto</h2>
+      <ul>
+        <li><a href="catalogo.html" aria-current="page">Alimentos y bebidas</a>
+          <ul>
+            <li><a href="catalogo.html">Aditivos</a></li>
+            <li><a href="catalogo.html">Especias y condimentos</a></li>
+          </ul>
+        </li>
+        <li><a href="catalogo.html">Material de empaque</a></li>
+        <li><a href="catalogo.html">Plásticos</a></li>
+        <li><a href="catalogo.html">Recubrimientos</a></li>
+      </ul>
+    </nav>
+
+    <section aria-labelledby="t-productos">
+      <h2 id="t-productos" class="visual-oculto">Productos</h2>
+      <div class="campo buscar-catalogo">
+        <label for="buscar">Buscar en esta línea</label>
+        <input id="buscar" type="search" placeholder="Nombre o uso, por ejemplo: sin azúcar">
+      </div>
+      <ul class="productos">
+        <li>
+          <div class="foto" role="img" aria-label="Foto pendiente: 5 especias"></div>
+          <div>
+            <h3><a href="producto.html">5 especias</a></h3>
+            <p><span class="linea">Especias y condimentos.</span> Mezcla para sazonar cárnicos, salsas y platos preparados.</p>
+          </div>
+          <a class="boton boton--chico" href="index.html?producto=5%20especias#contacto">Cotizar</a>
+        </li>
+        <li>
+          <div class="foto" role="img" aria-label="Foto pendiente: 7 especias"></div>
+          <div>
+            <h3><a href="producto.html">7 especias</a></h3>
+            <p><span class="linea">Especias y condimentos.</span> Mezcla para sazonar cárnicos, salsas y platos preparados.</p>
+          </div>
+          <a class="boton boton--chico" href="index.html?producto=7%20especias#contacto">Cotizar</a>
+        </li>
+        <li>
+          <div class="foto" role="img" aria-label="Foto pendiente: Acesulfame K"></div>
+          <div>
+            <h3><a href="producto.html">Acesulfame K</a></h3>
+            <p><span class="linea">Aditivos.</span> Edulcorante para alimentos y bebidas sin azúcar.</p>
+          </div>
+          <a class="boton boton--chico" href="index.html?producto=Acesulfame%20K#contacto">Cotizar</a>
+        </li>
+      </ul>
+      <p class="sin-resultados" role="status">No hay productos con ese nombre en esta línea. <a href="index.html#contacto">Pregúntanos por él</a>: también lo conseguimos en origen.</p>
+    </section>
+  </div>
+
+</main>
+
+<footer class="pie">
+  <div class="envoltura">
+    <div class="pie__rejilla">
+      <div>
+        <p class="pie__marca">Is Trade International</p>
+        <p>Solución integral para la industria de alimentos y bebidas, recubrimientos y plásticos.</p>
+      </div>
+      <div>
+        <h2>Productos</h2>
+        <ul>
+          <li><a href="catalogo.html">Alimentos y bebidas</a></li>
+          <li><a href="catalogo.html">Material de empaque</a></li>
+          <li><a href="catalogo.html">Plásticos</a></li>
+          <li><a href="catalogo.html">Recubrimientos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Empresa</h2>
+        <ul>
+          <li><a href="servicio.html">Cómo trabajamos</a></li>
+          <li><a href="empresas.html">Empresas</a></li>
+          <li><a href="pais.html">Países</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contacto</h2>
+        <ul>
+          <li><a href="mailto:sales@is-ti.com">sales@is-ti.com</a></li>
+          <li><a href="https://wa.me/584128975924">+58 412 897 5924</a></li>
+          <li><a href="https://www.instagram.com/istradevenezuela/">Instagram</a></li>
+          <li><a href="https://www.linkedin.com/company/75024029/">LinkedIn</a></li>
+          <li><a href="https://www.facebook.com/people/Is-Trade-Venezuela/100023769679380/">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pie__legal">
+      <p>© 2026 Is Trade International</p>
+      <p>Este sitio usa reCAPTCHA de Google para proteger el formulario.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/584128975924"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.2.5.1.6 0l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.1Z"/></svg>WhatsApp</a>
+
+<script src="js/site.js"></script>
+</body>
+</html>

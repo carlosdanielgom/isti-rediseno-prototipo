@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is Trade International · Materias primas para la industria</title>
+<meta name="claude:search" content="Prototipo de rediseño del sitio web de una importadora de materias primas industriales. Portada con una ruta de países que sirve de selector, catálogo con buscador, ficha de producto y formulario de cotización. Estilo sobrio en azul ultramar y acento cúrcuma, tipografía Archivo.">
+<meta name="description" content="Aditivos, especias, material de empaque, plásticos y recubrimientos. Embarque directo de fábrica a tu puerto, en contenedor completo o carga consolidada.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="envoltura">
+    <a class="logo" href="index.html"><img src="https://is-ti.com/assets/img/isti.png" alt="Is Trade International, inicio" width="64" height="44"></a>
+    <button class="abrir-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="catalogo.html">Productos</a>
+      <a href="servicio.html">Cómo trabajamos</a>
+      <details>
+        <summary>Países</summary>
+        <ul>
+          <li><a href="pais.html">Estados Unidos</a></li>
+          <li><a href="pais.html">Panamá</a></li>
+          <li><a href="pais.html">Colombia</a></li>
+          <li><a href="pais.html">Venezuela</a></li>
+          <li><a href="pais.html">Argentina</a></li>
+          <li><a href="pais.html">España</a></li>
+        </ul>
+      </details>
+      <a href="empresas.html">Empresas</a>
+      <a href="#contacto">Contacto</a>
+      <div class="idioma" role="group" aria-label="Idioma">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <section class="heroe">
+    <div class="envoltura">
+      <h1>Materias primas para la industria de alimentos, directo de fábrica a tu puerto</h1>
+      <p class="bajada">Importamos y distribuimos aditivos, especias, material de empaque, plásticos y recubrimientos. Embarcamos en contenedor completo o en carga consolidada.</p>
+      <div class="acciones">
+        <a class="boton boton--principal" href="#contacto">Pedir cotización</a>
+        <a class="boton" href="catalogo.html">Ver catálogo</a>
+      </div>
+
+      <nav class="ruta" aria-labelledby="ruta-titulo">
+        <p class="ruta__titulo" id="ruta-titulo">Elige tu país para ver su catálogo y sus oficinas</p>
+        <ol>
+          <li class="origen" style="--i:0"><span>Fábrica de origen<small>ADD foods y aliados</small></span></li>
+          <li style="--i:1"><a href="pais.html"><span class="ruta__pais">Estados Unidos</span><small>usa.is-ti.com</small></a></li>
+          <li style="--i:2"><a href="pais.html"><span class="ruta__pais">Panamá</span><small>panama.is-ti.com</small></a></li>
+          <li style="--i:3"><a href="pais.html"><span class="ruta__pais">Colombia</span><small>colombia.is-ti.com</small></a></li>
+          <li style="--i:4"><a href="pais.html"><span class="ruta__pais">Venezuela</span><small>venezuela.is-ti.com</small></a></li>
+          <li style="--i:5"><a href="pais.html"><span class="ruta__pais">Argentina</span><small>argentina.is-ti.com</small></a></li>
+          <li style="--i:6"><a href="pais.html"><span class="ruta__pais">España</span><small>espana.is-ti.com</small></a></li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <section class="seccion seccion--niebla" aria-labelledby="t-lineas">
+    <div class="envoltura">
+      <div class="seccion__cabeza">
+        <h2 id="t-lineas">Qué suministramos</h2>
+        <p>Cuatro líneas de producto para plantas industriales. Si no ves el insumo que buscas, pregúntanos: también lo conseguimos en origen.</p>
+      </div>
+      <ul class="lineas">
+        <li>
+          <h3><a href="catalogo.html">Alimentos y bebidas</a></h3>
+          <p>Aditivos, especias y condimentos para salsas, cárnicos, panificación, bebidas y procesamiento de alimentos.</p>
+        </li>
+        <li>
+          <h3><a href="catalogo.html">Material de empaque</a></h3>
+          <p>Insumos de empaque para plantas de alimentos y otras industrias.</p>
+        </li>
+        <li>
+          <h3><a href="catalogo.html">Plásticos</a></h3>
+          <p>Materias primas para la transformación de plástico.</p>
+        </li>
+        <li>
+          <h3><a href="catalogo.html">Recubrimientos</a></h3>
+          <p>Materias primas para pinturas y recubrimientos.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="seccion" aria-labelledby="t-pasos">
+    <div class="envoltura">
+      <div class="seccion__cabeza">
+        <h2 id="t-pasos">Cómo llega tu pedido</h2>
+        <p>Gestionamos la cadena de suministro completa, desde la fábrica hasta tu puerto de destino.</p>
+      </div>
+      <ol class="pasos">
+        <li>
+          <h3>Nos cuentas qué necesitas</h3>
+          <p>Producto, cantidad y puerto de destino. Te respondemos con una cotización.</p>
+        </li>
+        <li>
+          <h3>Producción en origen</h3>
+          <p>Coordinamos con la fábrica la producción y los certificados de calidad.</p>
+        </li>
+        <li>
+          <h3>Embarque FCL o LCL</h3>
+          <p>Contenedor completo o carga consolidada, según el volumen de tu pedido.</p>
+        </li>
+        <li>
+          <h3>Entrega en tu puerto</h3>
+          <p>Seguimos la carga hasta que llega a tu puerto de destino.</p>
+        </li>
+      </ol>
+      <p style="margin-top:2.5rem"><a href="servicio.html">Conoce el servicio de exportación e importación</a></p>
+    </div>
+  </section>
+
+  <section class="seccion seccion--niebla" aria-labelledby="t-add">
+    <div class="envoltura dividido">
+      <div>
+        <h2 id="t-add">Con el respaldo de ADD foods</h2>
+        <p>Combinamos nuestro portafolio exclusivo ADD foods con una gama amplia de aditivos e insumos industriales.</p>
+        <ul class="lista-puntos">
+          <li><strong>Directo de origen.</strong> Exportación directa desde la fábrica hacia tu país.</li>
+          <li><strong>Calidad certificada.</strong> Ingredientes y aditivos funcionales bajo estándares de certificación internacional.</li>
+          <li><strong>Portafolio completo.</strong> Soluciones técnicas para salsas, cárnicos, panificación y bebidas.</li>
+        </ul>
+      </div>
+      <div class="foto" role="img" aria-label="Foto pendiente: planta de producción de ADD foods">Foto: planta de producción ADD foods</div>
+    </div>
+  </section>
+
+  <section class="seccion" id="contacto" aria-labelledby="t-contacto">
+    <div class="envoltura contacto">
+      <div>
+        <h2 id="t-contacto">Pide una cotización</h2>
+        <p>Cuéntanos qué producto necesitas, en qué cantidad y a qué puerto. Te respondemos por correo o por WhatsApp.</p>
+        <dl>
+          <dt>Teléfono y WhatsApp</dt>
+          <dd><a href="https://wa.me/584128975924">+58 412 897 5924</a></dd>
+          <dt>Correo</dt>
+          <dd><a href="mailto:sales@is-ti.com">sales@is-ti.com</a></dd>
+        </dl>
+      </div>
+      <form class="formulario" action="#" novalidate>
+        <div class="fila">
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="empresa">Empresa</label>
+            <input id="empresa" name="empresa" autocomplete="organization">
+          </div>
+        </div>
+        <div class="fila">
+          <div class="campo">
+            <label for="correo">Correo</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" required>
+          </div>
+          <div class="campo">
+            <label for="pais">País de destino</label>
+            <input id="pais" name="pais" autocomplete="country-name">
+          </div>
+        </div>
+        <div class="campo">
+          <label for="producto">Producto</label>
+          <input id="producto" name="producto" placeholder="Por ejemplo: Acesulfame K">
+        </div>
+        <div class="campo">
+          <label for="mensaje">Cantidad y detalles</label>
+          <textarea id="mensaje" name="mensaje" required></textarea>
+        </div>
+        <div><button class="boton boton--principal" type="submit">Enviar solicitud</button></div>
+        <p class="aviso-enviado" role="status" tabindex="-1">Solicitud enviada. Te escribiremos a tu correo en un día hábil.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <div class="envoltura">
+    <div class="pie__rejilla">
+      <div>
+        <p class="pie__marca">Is Trade International</p>
+        <p>Solución integral para la industria de alimentos y bebidas, recubrimientos y plásticos.</p>
+      </div>
+      <div>
+        <h2>Productos</h2>
+        <ul>
+          <li><a href="catalogo.html">Alimentos y bebidas</a></li>
+          <li><a href="catalogo.html">Material de empaque</a></li>
+          <li><a href="catalogo.html">Plásticos</a></li>
+          <li><a href="catalogo.html">Recubrimientos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Empresa</h2>
+        <ul>
+          <li><a href="servicio.html">Cómo trabajamos</a></li>
+          <li><a href="empresas.html">Empresas</a></li>
+          <li><a href="pais.html">Países</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contacto</h2>
+        <ul>
+          <li><a href="mailto:sales@is-ti.com">sales@is-ti.com</a></li>
+          <li><a href="https://wa.me/584128975924">+58 412 897 5924</a></li>
+          <li><a href="https://www.instagram.com/istradevenezuela/">Instagram</a></li>
+          <li><a href="https://www.linkedin.com/company/75024029/">LinkedIn</a></li>
+          <li><a href="https://www.facebook.com/people/Is-Trade-Venezuela/100023769679380/">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pie__legal">
+      <p>© 2026 Is Trade International</p>
+      <p>Este sitio usa reCAPTCHA de Google para proteger el formulario.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/584128975924"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.2.5.1.6 0l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.1Z"/></svg>WhatsApp</a>
+
+<script src="js/site.js"></script>
+</body>
+</html>
